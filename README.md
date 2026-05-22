@@ -25,3 +25,14 @@ A invasão da Rússia foi um dos maiores desastres militares da história e marc
 - **Moscou em chamas:** Napoleão chegou a Moscou, mas encontrou a cidade praticamente abandonada e em chamas, sem condições de abrigar suas tropas durante o inverno.
 - **A retirada:** Forçado a recuar, o exército francês enfrentou o rigoroso inverno russo, a fome e os ataques constantes. Restaram apenas algumas dezenas de milhares de sobreviventes.
 - **Consequências:** A catástrofe enfraqueceu profundamente o poder de Napoleão e encorajou novas coligações europeias contra a França.
+
+## O Final de The Boys
+
+*The Boys* é uma série da Amazon Prime Video que satiriza o mundo dos super-heróis, expondo a corrupção, a manipulação corporativa e os abusos de poder por trás de figuras idolatradas pelo público.
+
+- **A premissa:** Um grupo de justiceiros sem poderes enfrenta "supes" corruptos controlados pela megacorporação Vought.
+- **Tom da série:** Mistura ultraviolência, humor ácido e crítica social mordaz, satirizando a cultura de celebridades e a política contemporânea.
+- **A reta final:** A temporada final encerra os arcos centrais de Homelander, Butcher e o restante do grupo, fechando o conflito que sustentou toda a trama.
+- **Recepção dividida:** O desfecho gerou opiniões bastante divergentes entre os fãs — para muitos, faltou ao final a coragem e o impacto que marcaram as temporadas anteriores.
+
+> Opinião pessoal: o final foi decepcionante. Depois de tanta construção, o desfecho não fez jus à intensidade e à ousadia que tornaram a série marcante. Odiei aquele troço.
