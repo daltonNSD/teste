@@ -133,6 +133,30 @@ Modules under `src/shared/` are cross-cutting helpers and should stay framework-
 
 - When asked to submmit a PR, it means you must do the WHOLE process: git add . -> git commit (MUST FOLLOW THE CONVENTION MENTIONED ABOVE) -> git push to the current branch.
 - Then you must create the PR description following the pull_request_template.md, the PR TITLE MUST BE IN PORTUGUESE PT-BR AND SO THE DESCRIPTION.
+- **Husky hooks:** when running the PR commands (`git commit` / `git push`), Husky is expected to run the tests as part of that process. Let the hooks run — **never** bypass them with `--no-verify`. If the hooks fail (e.g. the tests fail), stop the PR process and warn the user, reporting the failure output, instead of forcing the operation through.
+
+### Evidence (media in the PR)
+
+- Only add images/media **when opening the PR** (not at any other time).
+- **Ask the user for the absolute path** of the image/media file (e.g. `/home/user/screenshots/evidence.png`), then upload that file. Do NOT read the binary into context — just use the path to upload.
+- **Option 1: Release assets (best for videos).** Upload the file as a release asset and use the stable URL returned:
+
+```bash
+# create a "media" release (once); ignore the error if it already exists
+gh release create media-assets --title "Media" --notes "PR assets" || true
+
+# upload the file using the ABSOLUTE PATH the user provided
+gh release upload media-assets "/home/user/screenshots/evidence.png" --clobber
+
+# fetch the stable download URL of the uploaded asset (this is the command that returns the URL)
+gh release view media-assets --json assets \
+  --jq '.assets[] | select(.name=="evidence.png") | .url'
+```
+
+  The command above prints the stable URL, e.g.:
+  `https://github.com/OWNER/REPO/releases/download/media-assets/evidence.png`
+
+  Use that URL in the PR body. Images render with `![](url)`. For videos, GitHub usually renders an inline player in the PR markdown when the URL ends with a video extension.
 
 ### Code style
 
