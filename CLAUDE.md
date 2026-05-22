@@ -133,7 +133,6 @@ Modules under `src/shared/` are cross-cutting helpers and should stay framework-
 
 - When asked to submmit a PR, it means you must do the WHOLE process: git add . -> git commit (MUST FOLLOW THE CONVENTION MENTIONED ABOVE) -> git push to the current branch.
 - Then you must create the PR description following the pull_request_template.md, the PR TITLE MUST BE IN PORTUGUESE PT-BR AND SO THE DESCRIPTION.
-- **Husky hooks:** when running the PR commands (`git commit` / `git push`), Husky is expected to run the tests as part of that process. Let the hooks run — **never** bypass them with `--no-verify`. If the hooks fail (e.g. the tests fail), stop the PR process and warn the user, reporting the failure output, instead of forcing the operation through.
 
 ### Evidence (media in the PR)
 
@@ -153,10 +152,10 @@ gh release view media-assets --json assets \
   --jq '.assets[] | select(.name=="evidence.png") | .url'
 ```
 
-  The command above prints the stable URL, e.g.:
-  `https://github.com/OWNER/REPO/releases/download/media-assets/evidence.png`
+The command above prints the stable URL, e.g.:
+`https://github.com/OWNER/REPO/releases/download/media-assets/evidence.png`
 
-  Use that URL in the PR body. Images render with `![](url)`. For videos, GitHub usually renders an inline player in the PR markdown when the URL ends with a video extension.
+Use that URL in the PR body. Images render with `![](url)`. For videos, GitHub usually renders an inline player in the PR markdown when the URL ends with a video extension.
 
 ### Code style
 
