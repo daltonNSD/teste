@@ -137,7 +137,8 @@ Modules under `src/shared/` are cross-cutting helpers and should stay framework-
 ### Evidence (media in the PR)
 
 - Only add images/media **when opening the PR** (not at any other time).
-- **Ask the user for the absolute path** of the image/media file (e.g. `/home/user/screenshots/evidence.png`), then upload that file. Do NOT read the binary into context — just use the path to upload.
+- **Always ask the user whether they want to attach evidence — both images AND videos** (e.g. screenshots, screen recordings, demo `.mp4`/`.mov`). Make it explicit that videos are supported too, not just images.
+- **Ask the user for the absolute path** of the image/video file (e.g. `/home/user/screenshots/evidence.png` or `/home/user/videos/demo.mp4`), then upload that file. Do NOT read the binary into context — just use the path to upload (this matters especially for videos, which are too large to load).
 - **Option 1: Release assets (best for videos).** Upload the file as a release asset and use the stable URL returned:
 
 ```bash
@@ -155,7 +156,7 @@ gh release view media-assets --json assets \
 The command above prints the stable URL, e.g.:
 `https://github.com/OWNER/REPO/releases/download/media-assets/evidence.png`
 
-Use that URL in the PR body. Images render with `![](url)`. For videos, GitHub usually renders an inline player in the PR markdown when the URL ends with a video extension.
+Use that URL in the PR body. Images render with `![](url)`. For videos, paste the **raw URL** (not `![](url)`) — GitHub renders an inline player in the PR markdown when the URL ends with a video extension (`.mp4`, `.mov`, etc.). Release assets support large files (up to 2 GB), so this is the preferred path for videos.
 
 ### Code style
 
